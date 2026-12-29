@@ -1,0 +1,8 @@
+rule fpr0.005 | 11 candidate models: ada, et, gb, lgbm_full, lgbm_full_unclip, lgbm_noports, lgbm_noscore, lgbm_tuned, mlp, rf, xgb | 20 runs per rung used for single-run versions
+held out      naive      mean     worst      rank | 1-run naive (mean,>tol) 1-run mean-rule (mean,>tol)
+row             nan     0.041     0.071     0.071 |      nan         0%         0.071        85%
+5s_blk        0.061     0.061     0.000     0.061 |    0.039        75%         0.036        65%
+120s          0.046     0.227     0.227     0.227 |    0.024        50%         0.159        90%
+chrono        0.138     0.197     0.197     0.197 |    0.168       100%         0.141        85%
+average       0.082     0.162     0.141     0.162 |    0.077        75%         0.112        80%
+(naive = row. The average covers the held-out rungs other than row, so every column is averaged over the same rungs.)

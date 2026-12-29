@@ -1,0 +1,33 @@
+common models: ['lgbm_full', 'lgbm_noports', 'lgbm_noscore']
+
+[row] runs=10 median-winner=lgbm_noports
+  single-run winners: {'lgbm_full': 0.5, 'lgbm_noports': 0.4, 'lgbm_noscore': 0.1}
+  share of single runs whose winner differs from the median winner: 0.60
+
+[5s_rand] runs=10 median-winner=lgbm_noscore
+  single-run winners: {'lgbm_noscore': 0.5, 'lgbm_noports': 0.3, 'lgbm_full': 0.2}
+  share of single runs whose winner differs from the median winner: 0.50
+
+[5s_blk] runs=20 median-winner=lgbm_noscore
+  single-run winners: {'lgbm_full': 0.4, 'lgbm_noports': 0.3, 'lgbm_noscore': 0.3}
+  share of single runs whose winner differs from the median winner: 0.70
+
+[120s] runs=10 median-winner=lgbm_full
+  single-run winners: {'lgbm_noports': 0.5, 'lgbm_full': 0.3, 'lgbm_noscore': 0.2}
+  share of single runs whose winner differs from the median winner: 0.70
+
+[chrono] runs=10 median-winner=lgbm_noports
+  single-run winners: {'lgbm_noports': 0.7, 'lgbm_noscore': 0.3}
+  share of single runs whose winner differs from the median winner: 0.30
+
+Kendall tau between rung rankings (median MCC):
+         row vs 5s_rand    tau=-0.33 (n=3 models)
+         row vs 5s_blk     tau=-0.33 (n=3 models)
+         row vs 120s       tau=-0.33 (n=3 models)
+         row vs chrono     tau=+1.00 (n=3 models)
+     5s_rand vs 5s_blk     tau=+1.00 (n=3 models)
+     5s_rand vs 120s       tau=-0.33 (n=3 models)
+     5s_rand vs chrono     tau=-0.33 (n=3 models)
+      5s_blk vs 120s       tau=-0.33 (n=3 models)
+      5s_blk vs chrono     tau=-0.33 (n=3 models)
+        120s vs chrono     tau=-0.33 (n=3 models)

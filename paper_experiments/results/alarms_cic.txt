@@ -1,0 +1,18 @@
+capture: 9,536,823 flows over 72.1 h -> 132,328 flows/hour on average
+
+rung       model               FPR_med     FP_med    alarms/hour  runs
+row        lgbm_full          2.70e-05       51.5            3.6  10
+row        lgbm_noscore       2.96e-05       56.5            3.9  10
+row        rf                 2.88e-05       55.0            3.8  10
+5s_rand    lgbm_full          3.72e-05       71.0            4.9  10
+5s_rand    lgbm_noscore       3.59e-05       68.5            4.8  10
+5s_rand    rf                 3.70e-05       70.5            4.9  10
+5s_blk     lgbm_full          5.87e-05      112.0            7.8  20
+5s_blk     lgbm_noscore       6.89e-05      131.5            9.1  20
+5s_blk     rf                 5.03e-05       96.0            6.7  20
+5s_blk     et                 4.98e-05       95.0            6.6  20
+120s       lgbm_full          4.56e-05       87.0            6.0  10
+120s       lgbm_noscore       5.57e-05      106.5            7.4  10
+120s       rf                 4.24e-05       81.0            5.6  10
+chrono     lgbm_full          3.69e-05      144.5            4.9  10
+chrono     lgbm_noscore       2.80e-05      109.5            3.7  10

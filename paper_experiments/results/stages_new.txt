@@ -1,0 +1,66 @@
+
+=== random5  (20 runs)
+  lgbm_full
+     cleanup                      recall_med 0.042  test_attacks_med     19  runs 14
+     collection                   recall_med 0.751  test_attacks_med    101  runs 20
+     command and control          recall_med 0.447  test_attacks_med     14  runs 17
+     credential access            recall_med 1.000  test_attacks_med     12  runs 19
+     discovery                    recall_med 1.000  test_attacks_med     30  runs 19
+     exfiltration                 recall_med 1.000  test_attacks_med     10  runs 18
+     lateral movement             recall_med 1.000  test_attacks_med      4  runs 13
+     persistence                  recall_med 1.000  test_attacks_med      6  runs 9
+  lgbm_noscore
+     cleanup                      recall_med 0.500  test_attacks_med     19  runs 14
+     collection                   recall_med 0.757  test_attacks_med    101  runs 20
+     command and control          recall_med 0.500  test_attacks_med     14  runs 17
+     credential access            recall_med 1.000  test_attacks_med     12  runs 19
+     discovery                    recall_med 1.000  test_attacks_med     30  runs 19
+     exfiltration                 recall_med 1.000  test_attacks_med     10  runs 18
+     lateral movement             recall_med 1.000  test_attacks_med      4  runs 13
+     persistence                  recall_med 1.000  test_attacks_med      6  runs 9
+
+=== disjoint_chrono  (10 runs)
+  lgbm_full
+     cleanup                      recall_med 0.000  test_attacks_med    192  runs 10
+     lateral movement             recall_med 1.000  test_attacks_med     10  runs 10
+  lgbm_noscore
+     cleanup                      recall_med 0.000  test_attacks_med    192  runs 10
+     lateral movement             recall_med 1.000  test_attacks_med     10  runs 10
+
+=== disjoint_random5  (10 runs)
+  lgbm_full
+     cleanup                      recall_med 1.000  test_attacks_med     12  runs 7
+     collection                   recall_med 0.853  test_attacks_med    104  runs 10
+     command and control          recall_med 0.667  test_attacks_med     10  runs 7
+     credential access            recall_med 1.000  test_attacks_med     14  runs 9
+     discovery                    recall_med 1.000  test_attacks_med     32  runs 9
+     exfiltration                 recall_med 1.000  test_attacks_med     12  runs 9
+     lateral movement             recall_med 1.000  test_attacks_med      5  runs 8
+     persistence                  recall_med 0.500  test_attacks_med     18  runs 2
+  lgbm_noscore
+     cleanup                      recall_med 1.000  test_attacks_med     12  runs 7
+     collection                   recall_med 0.834  test_attacks_med    104  runs 10
+     command and control          recall_med 0.667  test_attacks_med     10  runs 7
+     credential access            recall_med 1.000  test_attacks_med     14  runs 9
+     discovery                    recall_med 1.000  test_attacks_med     32  runs 9
+     exfiltration                 recall_med 1.000  test_attacks_med     12  runs 9
+     lateral movement             recall_med 1.000  test_attacks_med      5  runs 8
+     persistence                  recall_med 0.500  test_attacks_med     18  runs 2
+
+=== cut4060  (10 runs)
+  lgbm_full
+     cleanup                      recall_med 0.302  test_attacks_med    192  runs 10
+     collection                   recall_med 0.750  test_attacks_med     38  runs 10
+     command and control          recall_med 0.393  test_attacks_med     14  runs 10
+     credential access            recall_med 0.733  test_attacks_med     58  runs 10
+     discovery                    recall_med 1.000  test_attacks_med     42  runs 10
+     lateral movement             recall_med 1.000  test_attacks_med     14  runs 10
+     persistence                  recall_med 0.318  test_attacks_med     44  runs 10
+  lgbm_noscore
+     cleanup                      recall_med 0.607  test_attacks_med    192  runs 10
+     collection                   recall_med 0.737  test_attacks_med     38  runs 10
+     command and control          recall_med 0.000  test_attacks_med     14  runs 10
+     credential access            recall_med 0.724  test_attacks_med     58  runs 10
+     discovery                    recall_med 1.000  test_attacks_med     42  runs 10
+     lateral movement             recall_med 1.000  test_attacks_med     14  runs 10
+     persistence                  recall_med 0.318  test_attacks_med     44  runs 10

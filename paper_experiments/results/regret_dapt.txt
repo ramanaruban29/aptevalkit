@@ -1,0 +1,13 @@
+select on  -> test on    models       picked     regret   1-run mean     1-run >tol
+row        -> 5s_blk         20           et      0.061        0.039            75%
+row        -> 120s           11           et      0.046        0.024            50%
+row        -> chrono         20           et      0.138        0.168           100%
+5s_blk     -> row            20          mlp      0.071        0.090           100%
+5s_blk     -> 120s           11          mlp      0.227        0.163            80%
+5s_blk     -> chrono         20          mlp      0.000        0.080            55%
+120s       -> row            11    lgbm_full      0.036        0.047            75%
+120s       -> 5s_blk         11    lgbm_full      0.022        0.040            70%
+120s       -> chrono         11    lgbm_full      0.197        0.167            95%
+chrono     -> row            20          mlp      0.071        0.090           100%
+chrono     -> 5s_blk         20          mlp      0.000        0.014             5%
+chrono     -> 120s           11          mlp      0.227        0.221           100%

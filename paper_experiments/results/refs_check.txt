@@ -1,0 +1,153 @@
+CHECK [1] ref1: Alshamrani, A., Myneni, S., Chowdhary, A., Huang, D.: A survey on advanced persistent threats: 
+        registry: A Survey on Advanced Persistent Threats: Techniques, Solutions, Challenges, and Research O | IEEE Communications Surveys &amp; Tutorials | vol 21 | pages 1851-1877 | 2019 | DOI 10.1109/comst.2019.2891891
+        -> title differs
+CHECK [2] ref4: National Institute of Standards and Technology: The NIST Cybersecurity Framework (CSF) 2.0. NIS
+        registry: The NIST Cybersecurity Framework (CSF) 2.0 |  | vol  | pages  | 2024 | DOI 10.6028/nist.cswp.29
+        -> title differs
+CHECK [3] ref5: MITRE Corporation: MITRE ATT&CK, Enterprise Matrix, version 18.1. https://attack.mitre.org (202
+        registry: Dataset of MITRE ATT&amp;CK Enterprise network attack PCAPNG | Datasets de idUS | vol  | pages  | 2026 | DOI 10.12795/11441/188391
+        -> title differs
+        -> NO DOI in your entry; best registry match below (DOI 10.12795/11441/188391)
+ERROR [4] ref6: Ghiasvand, E., Ray, S., Iqbal, S., Dadkhah, S., Ghorbani, A.A.: CICAPT-IIoT: a provenance-based | <HTTPError 404: 'Not Found'>
+CHECK [5] ref7: Axelsson, S.: The base-rate fallacy and the difficulty of intrusion detection. ACM Trans. Inf. 
+        registry: The base-rate fallacy and the difficulty of intrusion detection | ACM Transactions on Information and System Securit | vol 3 | pages 186-205 | 2000 | DOI 10.1145/357830.357849
+        -> title differs
+OK    [6] kapoor: Kapoor, S., Narayanan, A.: Leakage and the reproducibility crisis in machine-learning-based sci
+        registry: Leakage and the reproducibility crisis in machine-learning-based science | Patterns | vol 4 | pages 100804 | 2023 | DOI 10.1016/j.patter.2023.100804
+CHECK [7] arp: Arp, D., et al.: Dos and don'ts of machine learning in computer security. In: Proc. 31st USENIX
+        registry: USENIX Security Symposium | IEEE Security &amp; Privacy Magazine | vol 2 | pages c3-c3 | 2004 | DOI 10.1109/msp.2004.9
+        -> title differs
+        -> year 2022 vs registry 2004
+        -> pages pp. 3971-3988 vs registry c3-c3
+        -> NO DOI in your entry; best registry match below (DOI 10.1109/msp.2004.9)
+CHECK [8] bouth: Bouthillier, X., et al.: Accounting for variance in machine learning benchmarks. In: Proc. Mach
+        registry: 7 Replication in machine learning | The Emerging Science of Machine Learning Benchmark | vol  | pages 109-128 | 2026 | DOI 10.1515/9780691284309-010
+        -> title differs
+        -> year 2021 vs registry 2026
+        -> pages pp. 747-769 vs registry 109-128
+        -> NO DOI in your entry; best registry match below (DOI 10.1515/9780691284309-010)
+CHECK [9] dapt: Myneni, S., Chowdhary, A., Sabur, A., Sengupta, S., Agrawal, G., Huang, D., Kang, M.: DAPT 2020
+        registry: DAPT 2020 - Constructing a Benchmark Dataset for Advanced Persistent Threats | Communications in Computer and Information Science | vol  | pages 138-163 | 2020 | DOI 10.1007/978-3-030-59621-7_8
+        -> NO DOI in your entry; best registry match below (DOI 10.1007/978-3-030-59621-7_8)
+CHECK [10] conf: Rangan, R., Mascrenghe, A.: What a single run hides: repeated-run evidence for a two-stage auto
+        registry: Interactive Solution to Improve Flood Awareness Among Public – Flood Run | 2019 4th International Conference on Information T | vol  | pages 1-5 | 2019 | DOI 10.1109/icitr49409.2019.9407786
+        -> title differs
+        -> year 2026 vs registry 2019
+        -> first author Karunanayake not in your entry
+        -> NO DOI in your entry; best registry match below (DOI 10.1109/icitr49409.2019.9407786)
+CHECK [11] ref8: Roesch, M.: Snort: lightweight intrusion detection for networks. In: Proc. 13th USENIX Conf. on
+        registry: Performance Analysis of a Snort-based Intrusion Detection System for Wireless Sensor Netwo | International Journal of Research Publication and  | vol 4 | pages 1544-1547 | 2023 | DOI 10.55248/gengpi.2023.32489
+        -> title differs
+        -> year 1999 vs registry 2023
+        -> pages pp. 229-238 vs registry 1544-1547
+        -> first author Shetty not in your entry
+        -> NO DOI in your entry; best registry match below (DOI 10.55248/gengpi.2023.32489)
+OK    [12] ref9: Guo, J., Guo, H., Zhang, Z.: Research on high performance intrusion prevention system based on 
+        registry: Research on High Performance Intrusion Prevention System Based on Suricata | Highlights in Science, Engineering and Technology | vol 7 | pages 238-245 | 2022 | DOI 10.54097/hset.v7i.1077
+CHECK [13] ref10: Paxson, V.: Bro: a system for detecting network intruders in real-time. Comput. Netw. 31(23-24)
+        registry: Bro: a system for detecting network intruders in real-time | Computer Networks | vol 31 | pages 2435-2463 | 1999 | DOI 10.1016/s1389-1286(99)00112-7
+        -> title differs
+CHECK [14] ref11: Liao, H.J., Lin, C.H.R., Lin, Y.C., Tung, K.Y.: Intrusion detection system: a comprehensive rev
+        registry: Intrusion detection system: A comprehensive review | Journal of Network and Computer Applications | vol 36 | pages 16-24 | 2013 | DOI 10.1016/j.jnca.2012.09.004
+        -> title differs
+CHECK [15] ghafir: Ghafir, I., Hammoudeh, M., Prenosil, V., Han, L., Hegarty, R., Rabie, K., Aparicio-Navarro, F.J
+        registry: Detection of advanced persistent threat using machine-learning correlation analysis | Future Generation Computer Systems | vol 89 | pages 349-359 | 2018 | DOI 10.1016/j.future.2018.06.055
+        -> NO DOI in your entry; best registry match below (DOI 10.1016/j.future.2018.06.055)
+CHECK [16] unicorn: Han, X., Pasquier, T., Bates, A., Mickens, J., Seltzer, M.: Unicorn: runtime provenance-based d 
+        arXiv title: UNICORN: Runtime Provenance-Based Detector for Advanced Persistent Threats
+CHECK [17] ref18: Sahu, B., Chowdhury, S., Barnwal, R.P.: Near real time detection of APT attack in industrial Io
+        registry: Near Real Time Detection of APT Attack in Industrial IoT Environment | Proceedings of the 27th International Conference o | vol  | pages 148-152 | 2026 | DOI 10.1145/3772290.3772297
+        -> title differs
+CHECK [18] ref12: Ke, G., et al.: LightGBM: a highly efficient gradient boosting decision tree. In: Advances in N
+        registry: Quantized Training of Gradient Boosting Decision Trees | Advances in Neural Information Processing Systems  | vol  | pages 18822-18833 | 2022 | DOI 10.52202/068431-1367
+        -> title differs
+        -> year 2017 vs registry 2022
+        -> pages pp. 3146-3154 vs registry 18822-18833
+        -> first author Shi not in your entry
+        -> NO DOI in your entry; best registry match below (DOI 10.52202/068431-1367)
+CHECK [19] ref13: Abdelaziz, M.T., et al.: Enhancing network threat detection with random forest-based NIDS and p
+        registry: Enhancing Network Threat Detection with Random Forest-Based NIDS and Permutation Feature I | Journal of Network and Systems Management | vol 33 | pages  | 2024 | DOI 10.1007/s10922-024-09874-0
+        -> year 2025 vs registry 2024
+OK    [20] ref14: Sommer, R., Paxson, V.: Outside the closed world: on using machine learning for network intrusi
+        registry: Outside the Closed World: On Using Machine Learning for Network Intrusion Detection | 2010 IEEE Symposium on Security and Privacy | vol  | pages 305-316 | 2010 | DOI 10.1109/sp.2010.25
+CHECK [21] ref16: Mirsky, Y., Doitshman, T., Elovici, Y., Shabtai, A.: Kitsune: an ensemble of autoencoders for o
+        registry: Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection | Proceedings 2018 Network and Distributed System Se | vol  | pages  | 2018 | DOI 10.14722/ndss.2018.23204
+        -> title differs
+OK    [22] ref17: Hnamte, V., et al.: A novel two-stage deep learning model for network intrusion detection: LSTM
+        registry: A Novel Two-Stage Deep Learning Model for Network Intrusion Detection: LSTM-AE | IEEE Access | vol 11 | pages 37131-37148 | 2023 | DOI 10.1109/access.2023.3266979
+OK    [23] ref19: Chawla, N.V., Bowyer, K.W., Hall, L.O., Kegelmeyer, W.P.: SMOTE: synthetic minority over-sampli
+        registry: SMOTE: Synthetic Minority Over-sampling Technique | Journal of Artificial Intelligence Research | vol 16 | pages 321-357 | 2002 | DOI 10.1613/jair.953
+CHECK [24] ref20: Fern'andez, A., Garc'ia, S., Galar, M., Prati, R.C., Krawczyk, B., Herrera, F.: Learning from I
+        registry: Learning from Imbalanced Data Streams | Learning from Imbalanced Data Sets | vol  | pages 279-303 | 2018 | DOI 10.1007/978-3-319-98074-4_11
+        -> title differs
+        -> first author Fernández not in your entry
+        -> NO DOI in your entry; best registry match below (DOI 10.1007/978-3-319-98074-4_11)
+CHECK [25] tesseract: Pendlebury, F., Pierazzi, F., Jordaney, R., Kinder, J., Cavallaro, L.: TESSERACT: eliminating e
+        registry: Enabling Fair ML Evaluations for Security | Proceedings of the 2018 ACM SIGSAC Conference on C | vol  | pages 2264-2266 | 2018 | DOI 10.1145/3243734.3278505
+        -> title differs
+        -> year 2019 vs registry 2018
+        -> pages pp. 729-746 vs registry 2264-2266
+        -> NO DOI in your entry; best registry match below (DOI 10.1145/3243734.3278505)
+CHECK [26] engelen: Engelen, G., Rimmer, V., Joosen, W.: Troubleshooting an intrusion detection dataset: the CICIDS
+        registry: Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study | 2021 IEEE Security and Privacy Workshops (SPW) | vol  | pages 7-12 | 2021 | DOI 10.1109/spw53761.2021.00009
+        -> title differs
+CHECK [27] lanvin: Lanvin, M., Gimenez, P.-F., Han, Y., Majorczyk, F., M'e, L., Totel, 'E.: Errors in the CICIDS20
+        registry: Errors in the CICIDS2017 Dataset and the Significant Differences in Detection Performances | Lecture Notes in Computer Science | vol  | pages 18-33 | 2023 | DOI 10.1007/978-3-031-31108-6_2
+        -> title differs
+        -> year 2022 vs registry 2023
+        -> NO DOI in your entry; best registry match below (DOI 10.1007/978-3-031-31108-6_2)
+CHECK [28] flood: Flood, R., Engelen, G., Aspinall, D., Desmet, L.: Bad design smells in benchmark NIDS datasets.
+        registry: Bad Design Smells in Benchmark NIDS Datasets | 2024 IEEE 9th European Symposium on Security and P | vol  | pages 658-675 | 2024 | DOI 10.1109/eurosp60621.2024.00042
+        -> title differs
+        -> NO DOI in your entry; best registry match below (DOI 10.1109/eurosp60621.2024.00042)
+OK    [29] ref15: Cantone, M., Marrocco, C., Bria, A.: Machine learning in network intrusion detection: a cross-d
+        registry: Machine Learning in Network Intrusion Detection: A Cross-Dataset Generalization Study | IEEE Access | vol 12 | pages 144489-144508 | 2024 | DOI 10.1109/access.2024.3472907
+OK    [30] campos: Campos, J.R.: An empirical evaluation of validation practices for machine learning-based networ 
+        arXiv title: An Empirical Evaluation of Validation Practices for Machine Learning-Based Network Intrusion Detection
+CHECK [31] ref21: Davis, J., Goadrich, M.: The relationship between precision-recall and ROC curves. In: Proc. 23
+        registry: The relationship between Precision-Recall and ROC curves | Proceedings of the 23rd international conference o | vol  | pages 233-240 | 2006 | DOI 10.1145/1143844.1143874
+        -> title differs
+OK    [32] chicco: Chicco, D., Jurman, G.: The advantages of the Matthews correlation coefficient (MCC) over F1 sc
+        registry: The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in | BMC Genomics | vol 21 | pages  | 2020 | DOI 10.1186/s12864-019-6413-7
+CHECK [33] dietterich: Dietterich, T.G.: Approximate statistical tests for comparing supervised classification learnin
+        registry: Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms | Neural Computation | vol 10 | pages 1895-1923 | 1998 | DOI 10.1162/089976698300017197
+        -> NO DOI in your entry; best registry match below (DOI 10.1162/089976698300017197)
+CHECK [34] nadeau: Nadeau, C., Bengio, Y.: Inference for the generalization error. Mach. Learn. 52(3), 239-281 (20
+        registry: Inference for the Generalization Error | Machine Learning | vol 52 | pages 239-281 | 2003 | DOI 10.1023/a:1024068626366
+        -> title differs
+CHECK [35] demsar: Demsar, J.: Statistical comparisons of classifiers over multiple data sets. J. Mach. Learn. Res
+        registry: A Bayesian approach for comparing cross-validated algorithms on multiple data sets | Machine Learning | vol 100 | pages 285-304 | 2015 | DOI 10.1007/s10994-015-5486-z
+        -> title differs
+        -> year 2006 vs registry 2015
+        -> pages 7, 1-30 vs registry 285-304
+        -> volume (registry 100)
+        -> first author Corani not in your entry
+        -> NO DOI in your entry; best registry match below (DOI 10.1007/s10994-015-5486-z)
+CHECK [36] benavoli: Benavoli, A., Corani, G., Demsar, J., Zaffalon, M.: Time for a change: a tutorial for comparing
+        registry: Statistical comparison of classifiers through Bayesian hierarchical modelling | Machine Learning | vol 106 | pages 1817-1837 | 2017 | DOI 10.1007/s10994-017-5641-9
+        -> title differs
+        -> volume (registry 106)
+        -> NO DOI in your entry; best registry match below (DOI 10.1007/s10994-017-5641-9)
+CHECK [37] xgb: Chen, T., Guestrin, C.: XGBoost: a scalable tree boosting system. In: Proc. 22nd ACM SIGKDD Int
+        registry: XGBoost | Proceedings of the 22nd ACM SIGKDD International C | vol  | pages 785-794 | 2016 | DOI 10.1145/2939672.2939785
+        -> title differs
+CHECK [38] rf: Breiman, L.: Random forests. Mach. Learn. 45(1), 5-32 (2001). https://doi.org/10.1023/A:1010933
+        registry: Random Forests | Machine Learning | vol 45 | pages 5-32 | 2001 | DOI 10.1023/a:1010933404324
+        -> title differs
+CHECK [39] et: Geurts, P., Ernst, D., Wehenkel, L.: Extremely randomized trees. Mach. Learn. 63(1), 3-42 (2006
+        registry: Extremely randomized trees | Machine Learning | vol 63 | pages 3-42 | 2006 | DOI 10.1007/s10994-006-6226-1
+        -> title differs
+CHECK [40] gb: Friedman, J.H.: Greedy function approximation: a gradient boosting machine. Ann. Stat. 29(5), 1
+        registry: Greedy function approximation: A gradient boosting machine. | The Annals of Statistics | vol 29 | pages 1189-1232 | 2001 | DOI 10.1214/aos/1013203451
+        -> title differs
+OK    [41] freund: Freund, Y., Schapire, R.E.: A decision-theoretic generalization of on-line learning and an appl
+        registry: A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting | Journal of Computer and System Sciences | vol 55 | pages 119-139 | 1997 | DOI 10.1006/jcss.1997.1504
+CHECK [42] iforest: Liu, F.T., Ting, K.M., Zhou, Z.-H.: Isolation forest. In: Proc. IEEE Int. Conf. on Data Mining 
+        registry: Isolation Forest | 2008 Eighth IEEE International Conference on Data  | vol  | pages 413-422 | 2008 | DOI 10.1109/icdm.2008.17
+        -> title differs
+CHECK [43] ocsvm: Sch"olkopf, B., Platt, J.C., Shawe-Taylor, J., Smola, A.J., Williamson, R.C.: Estimating the su
+        registry: Estimating the Support of a High-Dimensional Distribution | Neural Computation | vol 13 | pages 1443-1471 | 2001 | DOI 10.1162/089976601750264965
+        -> title differs
+        -> first author Schölkopf not in your entry
+
+9 OK, 34 to check

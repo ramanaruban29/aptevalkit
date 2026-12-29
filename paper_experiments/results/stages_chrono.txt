@@ -1,0 +1,8 @@
+
+=== chrono  (10 runs)
+  lgbm_full
+     cleanup                      recall_med 0.000  test_attacks_med    192  runs 10
+     lateral movement             recall_med 1.000  test_attacks_med     10  runs 10
+  lgbm_noscore
+     cleanup                      recall_med 0.000  test_attacks_med    192  runs 10
+     lateral movement             recall_med 1.000  test_attacks_med     10  runs 10

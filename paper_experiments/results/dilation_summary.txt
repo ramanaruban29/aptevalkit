@@ -1,0 +1,33 @@
+10 runs. Only attack test flows are edited, so thresholds and false positives are unchanged.
+
+median over runs, rule fpr0.005
+  base    MCC 0.878  recall 0.838
+  dil0.5  MCC 0.882  recall 0.844
+  dil2    MCC 0.840  recall 0.780
+  dil10   MCC 0.650  recall 0.505
+  dil30   MCC 0.626  recall 0.480
+  pad2    MCC 0.862  recall 0.815
+
+median over runs, rule mccrule
+  base    MCC 0.884  recall 0.877
+  dil0.5  MCC 0.886  recall 0.881
+  dil2    MCC 0.879  recall 0.869
+  dil10   MCC 0.793  recall 0.757
+  dil30   MCC 0.742  recall 0.707
+  pad2    MCC 0.865  recall 0.856
+
+differences A minus B (positive = A better), run-bootstrap interval, Nadeau-Bengio corrected t-test
+  P1 fpr0.005  base   minus dil2   +0.044 [+0.022, +0.069] p_raw 0.123 p_adj 0.370 | A better 10/10
+  P1 mccrule   base   minus dil2   +0.032 [+0.011, +0.056] p_raw 0.237 p_adj 0.710 | A better 8/10
+  P2 fpr0.005  base   minus dil10  +0.151 [+0.093, +0.213] p_raw 0.048 p_adj 0.145 | A better 10/10
+  P2 mccrule   base   minus dil10  +0.105 [+0.045, +0.173] p_raw 0.181 p_adj 0.543 | A better 10/10
+  P3 fpr0.005  pad2   minus dil10  +0.134 [+0.082, +0.192] p_raw 0.057 p_adj 0.171 | A better 10/10
+  P3 mccrule   pad2   minus dil10  +0.086 [+0.037, +0.145] p_raw 0.192 p_adj 0.576 | A better 10/10
+  E1 fpr0.005  base   minus dil0.5 +0.003 [-0.007, +0.015] p_raw 0.810 exploratory | A better 6/10
+  E1 mccrule   base   minus dil0.5 +0.013 [+0.001, +0.027] p_raw 0.413 exploratory | A better 6/10
+  E2 fpr0.005  base   minus dil30  +0.210 [+0.126, +0.295] p_raw 0.052 exploratory | A better 10/10
+  E2 mccrule   base   minus dil30  +0.146 [+0.063, +0.235] p_raw 0.167 exploratory | A better 10/10
+  E3 fpr0.005  base   minus pad2   +0.018 [+0.004, +0.040] p_raw 0.429 exploratory | A better 10/10
+  E3 mccrule   base   minus pad2   +0.019 [+0.003, +0.038] p_raw 0.361 exploratory | A better 9/10
+
+sanity: unedited MCC here minus 'base' of dapt_redundancy_test.py, same seed: median +0.000, range [+0.000, +0.000] over 10 seeds

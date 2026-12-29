@@ -1,0 +1,20 @@
+
+=== loso  (24 runs)
+  lgbm_full
+     cleanup                      recall_med 0.000  test_attacks_med    192  runs 3
+     collection                   recall_med 0.270  test_attacks_med    460  runs 3
+     command and control          recall_med 0.500  test_attacks_med     56  runs 3
+     credential access            recall_med 0.586  test_attacks_med     58  runs 3
+     discovery                    recall_med 0.920  test_attacks_med    138  runs 3
+     exfiltration                 recall_med 1.000  test_attacks_med     42  runs 3
+     lateral movement             recall_med 0.000  test_attacks_med     14  runs 3
+     persistence                  recall_med 0.318  test_attacks_med     44  runs 3
+  lgbm_noscore
+     cleanup                      recall_med 0.000  test_attacks_med    192  runs 3
+     collection                   recall_med 0.378  test_attacks_med    460  runs 3
+     command and control          recall_med 0.500  test_attacks_med     56  runs 3
+     credential access            recall_med 0.586  test_attacks_med     58  runs 3
+     discovery                    recall_med 0.906  test_attacks_med    138  runs 3
+     exfiltration                 recall_med 1.000  test_attacks_med     42  runs 3
+     lateral movement             recall_med 0.000  test_attacks_med     14  runs 3
+     persistence                  recall_med 0.318  test_attacks_med     44  runs 3

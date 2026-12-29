@@ -1,0 +1,25 @@
+common models: ['ada', 'lgbm_full', 'lgbm_full_clip', 'lgbm_noports', 'lgbm_noscore', 'rf']
+
+[row] runs=10 median-winner=rf
+  single-run winners: {'rf': 0.7, 'lgbm_noports': 0.2, 'lgbm_full_clip': 0.1}
+  share of single runs whose winner differs from the median winner: 0.30
+
+[5s_rand] runs=10 median-winner=lgbm_noscore
+  single-run winners: {'lgbm_noscore': 0.4, 'ada': 0.3, 'lgbm_full': 0.1, 'lgbm_noports': 0.1, 'rf': 0.1}
+  share of single runs whose winner differs from the median winner: 0.60
+
+[5s_blk] runs=20 median-winner=rf
+  single-run winners: {'rf': 0.45, 'ada': 0.15, 'lgbm_noscore': 0.15, 'lgbm_full': 0.1, 'lgbm_noports': 0.1, 'lgbm_full_clip': 0.05}
+  share of single runs whose winner differs from the median winner: 0.55
+
+[120s] runs=10 median-winner=rf
+  single-run winners: {'rf': 0.6, 'ada': 0.2, 'lgbm_noports': 0.2}
+  share of single runs whose winner differs from the median winner: 0.40
+
+Kendall tau between rung rankings (median MCC):
+         row vs 5s_rand    tau=-0.20 (n=6 models)
+         row vs 5s_blk     tau=+0.33 (n=6 models)
+         row vs 120s       tau=+0.20 (n=6 models)
+     5s_rand vs 5s_blk     tau=+0.20 (n=6 models)
+     5s_rand vs 120s       tau=-0.20 (n=6 models)
+      5s_blk vs 120s       tau=+0.33 (n=6 models)

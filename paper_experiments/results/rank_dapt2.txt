@@ -1,0 +1,33 @@
+common models: ['ada', 'et', 'gb', 'lgbm_full', 'lgbm_full_unclip', 'lgbm_noports', 'lgbm_noscore', 'lgbm_tuned', 'mlp', 'rf', 'xgb']
+
+[row] runs=20 median-winner=et
+  single-run winners: {'et': 0.5, 'lgbm_full': 0.25, 'lgbm_full_unclip': 0.15, 'lgbm_noscore': 0.1}
+  share of single runs whose winner differs from the median winner: 0.50
+
+[5s_rand] runs=20 median-winner=lgbm_full_unclip
+  single-run winners: {'lgbm_full_unclip': 0.35, 'et': 0.15, 'lgbm_full': 0.15, 'lgbm_noscore': 0.15, 'lgbm_tuned': 0.15, 'gb': 0.05}
+  share of single runs whose winner differs from the median winner: 0.65
+
+[5s_blk] runs=20 median-winner=mlp
+  single-run winners: {'mlp': 0.45, 'gb': 0.15, 'rf': 0.15, 'lgbm_noscore': 0.1, 'lgbm_tuned': 0.1, 'xgb': 0.05}
+  share of single runs whose winner differs from the median winner: 0.55
+
+[120s] runs=20 median-winner=lgbm_full
+  single-run winners: {'et': 0.25, 'lgbm_full': 0.2, 'lgbm_full_unclip': 0.15, 'lgbm_tuned': 0.15, 'lgbm_noscore': 0.1, 'lgbm_noports': 0.05, 'mlp': 0.05, 'xgb': 0.05}
+  share of single runs whose winner differs from the median winner: 0.80
+
+[chrono] runs=20 median-winner=mlp
+  single-run winners: {'mlp': 0.95, 'gb': 0.05}
+  share of single runs whose winner differs from the median winner: 0.05
+
+Kendall tau between rung rankings (median MCC):
+         row vs 5s_rand    tau=+0.60 (n=11 models)
+         row vs 5s_blk     tau=+0.53 (n=11 models)
+         row vs 120s       tau=+0.53 (n=11 models)
+         row vs chrono     tau=-0.42 (n=11 models)
+     5s_rand vs 5s_blk     tau=+0.56 (n=11 models)
+     5s_rand vs 120s       tau=+0.78 (n=11 models)
+     5s_rand vs chrono     tau=-0.45 (n=11 models)
+      5s_blk vs 120s       tau=+0.49 (n=11 models)
+      5s_blk vs chrono     tau=-0.24 (n=11 models)
+        120s vs chrono     tau=-0.53 (n=11 models)
